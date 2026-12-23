@@ -46,7 +46,7 @@ python-dotenv==1.2.2
 python-json-logger==4.1.0
 
 # Development Tools
-black==26.5.1
+black==26.10.1
 ruff==0.16.0
 mypy==2.3.0
 
